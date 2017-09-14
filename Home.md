@@ -20,18 +20,18 @@ Step 3) Install Packages: Go to TOOLS -> NuGet Package Manager -> Package Manage
  
 Step 5) MTM Integration
  
-      Step 5.1) Create test case on MTM and add the number as tag in the respective feature, example:
+Step 5.1) Create test case on MTM and add the number as tag in the respective feature, example:
                
-                https://drive.google.com/open?id=0B-gOdMfqrRIAa0xMRk5qbzUyMi1kRmtudWV5RVlTeEtKRnFR
+https://drive.google.com/open?id=0B-gOdMfqrRIAa0xMRk5qbzUyMi1kRmtudWV5RVlTeEtKRnFR
 
-      Step 5.2) Open prompt command and execute the steps below:
+Step 5.2) Open prompt command and execute the steps below:
  
-                Open the project folder and copy  specsync4mtm.cmd --tfsUrl http://tfs2.dell.com:8080/tfs/...
+Open the project folder and copy  specsync4mtm.cmd --tfsUrl http://tfs2.dell.com:8080/tfs/...
  
-                Example: C:\Projects\BDD\CADET_APP\CADET_APP>specsync4mtm.cmd --tfsUrl http://tfs2.dell.c
+Example: C:\Projects\BDD\CADET_APP\CADET_APP>specsync4mtm.cmd --tfsUrl http://tfs2.dell.c
                 om:8080/tfs/xxxx/eDellPrograms
-                
-                (https://drive.google.com/file/d/0B-gOdMfqrRIAR3V5UWlLdlhyOGJCaGFETjhVQjNaYnpDZEhr/view?usp=sharing)
+
+https://drive.google.com/file/d/0B-gOdMfqrRIAR3V5UWlLdlhyOGJCaGFETjhVQjNaYnpDZEhr/view?usp=sharing
 
                
 

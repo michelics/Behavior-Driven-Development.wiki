@@ -30,9 +30,9 @@ Step 5) MTM Integration
  
                 Example: C:\Projects\BDD\CADET_APP\CADET_APP>specsync4mtm.cmd --tfsUrl http://tfs2.dell.c
                 om:8080/tfs/xxxx/eDellPrograms
+                
+                [Example](https://drive.google.com/file/d/0B-gOdMfqrRIAR3V5UWlLdlhyOGJCaGFETjhVQjNaYnpDZEhr/view?usp=sharing)
 
-![IMG MTM Integration](https://drive.google.com/file/d/0B-gOdMfqrRIAR3V5UWlLdlhyOGJCaGFETjhVQjNaYnpDZEhr/view?usp=sharing)
- 
                
 
 

@@ -26,9 +26,9 @@ https://drive.google.com/open?id=0B-gOdMfqrRIAa0xMRk5qbzUyMi1kRmtudWV5RVlTeEtKRn
 
 Step 5.2) Open prompt command and execute the steps below:
  
-Open the project folder and copy  specsync4mtm.cmd --tfsUrl (http://tfs2.dell.com:8080/tfs/...)
+          Open the project folder and copy  specsync4mtm.cmd --tfsUrl http://tfs2.dell.com:8080/tfs/...
  
-Example: C:\Projects\BDD\CADET_APP\CADET_APP>specsync4mtm.cmd --tfsUrl http://tfs2.dell.c
+          Example: C:\Projects\BDD\CADET_APP\CADET_APP>specsync4mtm.cmd --tfsUrl http://tfs2.dell.c
                 om:8080/tfs/xxxx/eDellPrograms
 
 https://drive.google.com/file/d/0B-gOdMfqrRIAR3V5UWlLdlhyOGJCaGFETjhVQjNaYnpDZEhr/view?usp=sharing

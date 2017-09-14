@@ -22,7 +22,7 @@ Step 5) MTM Integration
  
       Step 5.1) Create test case on MTM and add the number as tag in the respective feature, example:
                
-![IMG Feature](https://drive.google.com/file/d/0B-gOdMfqrRIAa0xMRk5qbzUyMi1kRmtudWV5RVlTeEtKRnFR/view?usp=sharing)
+                (https://drive.google.com/file/d/0B-gOdMfqrRIAa0xMRk5qbzUyMi1kRmtudWV5RVlTeEtKRnFR/view?usp=sharing)
 
       Step 5.2) Open prompt command and execute the steps below:
  
@@ -31,7 +31,7 @@ Step 5) MTM Integration
                 Example: C:\Projects\BDD\CADET_APP\CADET_APP>specsync4mtm.cmd --tfsUrl http://tfs2.dell.c
                 om:8080/tfs/xxxx/eDellPrograms
                 
-                [Example](https://drive.google.com/file/d/0B-gOdMfqrRIAR3V5UWlLdlhyOGJCaGFETjhVQjNaYnpDZEhr/view?usp=sharing)
+                (https://drive.google.com/file/d/0B-gOdMfqrRIAR3V5UWlLdlhyOGJCaGFETjhVQjNaYnpDZEhr/view?usp=sharing)
 
                
 

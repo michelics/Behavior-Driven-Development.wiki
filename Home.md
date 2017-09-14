@@ -22,8 +22,7 @@ Step 5) MTM Integration
  
       Step 5.1) Create test case on MTM and add the number as tag in the respective feature, example:
                
-                (https://drive.google.com/file/d/0B-gOdMfqrRIAa0xMRk5qbzUyMi1kRmtudWV5RVlTeEtKRnFR/view?usp=sharing)
-                 ![](https://drive.google.com/open?id=0B-gOdMfqrRIAa0xMRk5qbzUyMi1kRmtudWV5RVlTeEtKRnFR)
+                https://drive.google.com/open?id=0B-gOdMfqrRIAa0xMRk5qbzUyMi1kRmtudWV5RVlTeEtKRnFR
 
       Step 5.2) Open prompt command and execute the steps below:
  
